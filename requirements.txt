@@ -1,0 +1,12 @@
+langgraph 
+langchain 
+langchain-community 
+langchain-core
+langchain-ollama
+streamlit
+pypdf 
+python-docx 
+faiss-cpu 
+sentence-transformers
+langchain[serpapi]
+google-search-results
